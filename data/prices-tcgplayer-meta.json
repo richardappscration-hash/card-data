@@ -1,9 +1,9 @@
 {
- "updatedAt": "2026-12-01T10:04:36.632Z",
+ "updatedAt": "2026-12-02T16:56:41.218Z",
  "source": "tcgcsv.com (TCGplayer, marche americain)",
  "currency": "EUR",
- "rateUsdEur": 0.91794,
- "rateDate": "2026-11-30",
+ "rateUsdEur": 0.92115,
+ "rateDate": "2026-12-02",
  "counts": {
   "library": 2812,
   "priced": 2640,
