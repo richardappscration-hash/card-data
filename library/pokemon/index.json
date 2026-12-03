@@ -1,6 +1,6 @@
 {
  "game": "pokemon",
- "updatedAt": "2026-12-01T10:06:17.673Z",
+ "updatedAt": "2026-12-03T21:07:34.861Z",
  "groups": [
   {
    "label": "Méga-Évolution",
@@ -74,7 +74,7 @@
      "name": "MEP Black Star Promos",
      "serie": "Méga-Évolution",
      "releaseDate": "2025-09-26",
-     "total": 108,
+     "total": 115,
      "logo": null
     },
     {
@@ -99,20 +99,20 @@
    "label": "Écarlate et Violet",
    "sets": [
     {
-     "id": "sv10.5w",
-     "name": "Flamme Blanche",
-     "serie": "Écarlate et Violet",
-     "releaseDate": "2025-07-17",
-     "total": 173,
-     "logo": "https://assets.tcgdex.net/fr/sv/sv10.5w/logo"
-    },
-    {
      "id": "sv10.5b",
      "name": "Foudre Noire",
      "serie": "Écarlate et Violet",
      "releaseDate": "2025-07-17",
      "total": 172,
      "logo": "https://assets.tcgdex.net/fr/sv/sv10.5b/logo"
+    },
+    {
+     "id": "sv10.5w",
+     "name": "Flamme Blanche",
+     "serie": "Écarlate et Violet",
+     "releaseDate": "2025-07-17",
+     "total": 173,
+     "logo": "https://assets.tcgdex.net/fr/sv/sv10.5w/logo"
     },
     {
      "id": "sv10",
@@ -219,6 +219,14 @@
      "logo": "https://assets.tcgdex.net/fr/sv/sv02/logo"
     },
     {
+     "id": "svp",
+     "name": "SVP Black Star Promos",
+     "serie": "Écarlate et Violet",
+     "releaseDate": "2023-03-31",
+     "total": 220,
+     "logo": null
+    },
+    {
      "id": "sve",
      "name": "Écarlate et Violet Énergie",
      "serie": "Écarlate et Violet",
@@ -233,14 +241,6 @@
      "releaseDate": "2023-03-31",
      "total": 258,
      "logo": "https://assets.tcgdex.net/fr/sv/sv01/logo"
-    },
-    {
-     "id": "svp",
-     "name": "SVP Black Star Promos",
-     "serie": "Écarlate et Violet",
-     "releaseDate": "2023-03-31",
-     "total": 220,
-     "logo": null
     }
    ]
   },
@@ -373,20 +373,20 @@
      "logo": "https://assets.tcgdex.net/fr/swsh/swsh12.5/logo"
     },
     {
-     "id": "swsh12",
-     "name": "Tempête Argentée",
-     "serie": "Épée et Bouclier",
-     "releaseDate": "2022-11-11",
-     "total": 215,
-     "logo": "https://assets.tcgdex.net/fr/swsh/swsh12/logo"
-    },
-    {
      "id": "swsh12tg",
      "name": "Tempête Argentée Galerie de Dresseurs",
      "serie": "Épée et Bouclier",
      "releaseDate": "2022-11-11",
      "total": 30,
      "logo": null
+    },
+    {
+     "id": "swsh12",
+     "name": "Tempête Argentée",
+     "serie": "Épée et Bouclier",
+     "releaseDate": "2022-11-11",
+     "total": 215,
+     "logo": "https://assets.tcgdex.net/fr/swsh/swsh12/logo"
     },
     {
      "id": "swsh11",
@@ -453,20 +453,20 @@
      "logo": "https://assets.tcgdex.net/fr/swsh/swsh8/logo"
     },
     {
-     "id": "cel25cc",
-     "name": "Célébrations Collection Classique",
-     "serie": "Épée et Bouclier",
-     "releaseDate": "2021-10-08",
-     "total": 25,
-     "logo": null
-    },
-    {
      "id": "cel25",
      "name": "Célébrations",
      "serie": "Épée et Bouclier",
      "releaseDate": "2021-10-08",
      "total": 25,
      "logo": "https://assets.tcgdex.net/fr/swsh/cel25/logo"
+    },
+    {
+     "id": "cel25cc",
+     "name": "Célébrations Collection Classique",
+     "serie": "Épée et Bouclier",
+     "releaseDate": "2021-10-08",
+     "total": 25,
+     "logo": null
     },
     {
      "id": "swsh7",
@@ -727,14 +727,6 @@
      "logo": null
     },
     {
-     "id": "tk-xy-su",
-     "name": "XY Kit du dresseur (Suicune)",
-     "serie": "Kits du dresseur",
-     "releaseDate": "2016-04-27",
-     "total": 30,
-     "logo": null
-    },
-    {
      "id": "tk-xy-p",
      "name": "XY Kit du dresseur (Pikachu Libre)",
      "serie": "Kits du dresseur",
@@ -743,10 +735,10 @@
      "logo": null
     },
     {
-     "id": "tk-xy-latio",
-     "name": "XY Kit du dresseur (Latios)",
+     "id": "tk-xy-su",
+     "name": "XY Kit du dresseur (Suicune)",
      "serie": "Kits du dresseur",
-     "releaseDate": "2015-04-29",
+     "releaseDate": "2016-04-27",
      "total": 30,
      "logo": null
     },
@@ -759,16 +751,24 @@
      "logo": null
     },
     {
-     "id": "tk-xy-b",
-     "name": "XY Kit du dresseur (Scalproie)",
+     "id": "tk-xy-latio",
+     "name": "XY Kit du dresseur (Latios)",
      "serie": "Kits du dresseur",
-     "releaseDate": "2014-11-01",
+     "releaseDate": "2015-04-29",
      "total": 30,
      "logo": null
     },
     {
      "id": "tk-xy-w",
      "name": "XY Kit du dresseur (Grodoudou)",
+     "serie": "Kits du dresseur",
+     "releaseDate": "2014-11-01",
+     "total": 30,
+     "logo": null
+    },
+    {
+     "id": "tk-xy-b",
+     "name": "XY Kit du dresseur (Scalproie)",
      "serie": "Kits du dresseur",
      "releaseDate": "2014-11-01",
      "total": 30,
@@ -791,16 +791,16 @@
      "logo": null
     },
     {
-     "id": "tk-bw-z",
-     "name": "BW Kit du dresseur (Zoroark)",
+     "id": "tk-bw-e",
+     "name": "BW Kit du dresseur (Minitaupe)",
      "serie": "Kits du dresseur",
      "releaseDate": "2011-09-01",
      "total": 30,
      "logo": null
     },
     {
-     "id": "tk-bw-e",
-     "name": "BW Kit du dresseur (Minitaupe)",
+     "id": "tk-bw-z",
+     "name": "BW Kit du dresseur (Zoroark)",
      "serie": "Kits du dresseur",
      "releaseDate": "2011-09-01",
      "total": 30,
@@ -823,19 +823,19 @@
      "logo": null
     },
     {
-     "id": "tk-dp-l",
-     "name": "DP Kit dresseur (Lucario)",
-     "serie": "Kits du dresseur",
-     "releaseDate": "2007-09-01",
-     "total": 11,
-     "logo": null
-    },
-    {
      "id": "tk-dp-m",
      "name": "DP Kit dresseur (Manaphy)",
      "serie": "Kits du dresseur",
      "releaseDate": "2007-09-01",
      "total": 12,
+     "logo": null
+    },
+    {
+     "id": "tk-dp-l",
+     "name": "DP Kit dresseur (Lucario)",
+     "serie": "Kits du dresseur",
+     "releaseDate": "2007-09-01",
+     "total": 11,
      "logo": null
     },
     {
@@ -980,20 +980,20 @@
      "logo": "https://assets.tcgdex.net/fr/xy/xy2/logo"
     },
     {
-     "id": "xy1",
-     "name": "XY",
-     "serie": "XY",
-     "releaseDate": "2014-02-05",
-     "total": 146,
-     "logo": "https://assets.tcgdex.net/fr/xy/xy1/logo"
-    },
-    {
      "id": "xya",
      "name": "carte alternative A Jaune",
      "serie": "XY",
      "releaseDate": "2014-02-05",
      "total": 6,
      "logo": null
+    },
+    {
+     "id": "xy1",
+     "name": "XY",
+     "serie": "XY",
+     "releaseDate": "2014-02-05",
+     "total": 146,
+     "logo": "https://assets.tcgdex.net/fr/xy/xy1/logo"
     },
     {
      "id": "xy0",
@@ -1314,20 +1314,20 @@
      "logo": "https://assets.tcgdex.net/fr/dp/dp2/logo"
     },
     {
-     "id": "dp1",
-     "name": "Diamant & Perle",
-     "serie": "Diamant & Perle",
-     "releaseDate": "2007-05-01",
-     "total": 130,
-     "logo": "https://assets.tcgdex.net/fr/dp/dp1/logo"
-    },
-    {
      "id": "dpp",
      "name": "Promo DP",
      "serie": "Diamant & Perle",
      "releaseDate": "2007-05-01",
      "total": 42,
      "logo": null
+    },
+    {
+     "id": "dp1",
+     "name": "Diamant & Perle",
+     "serie": "Diamant & Perle",
+     "releaseDate": "2007-05-01",
+     "total": 130,
+     "logo": "https://assets.tcgdex.net/fr/dp/dp1/logo"
     }
    ]
   },
