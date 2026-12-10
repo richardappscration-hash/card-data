@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-09T06:05:28.734Z",
+ "updatedAt": "2026-12-10T09:55:56.215Z",
  "source": "TCGdex (Cardmarket pour l'Europe, TCGplayer pour les US)",
- "rateUsdEur": 0.922,
- "rateDate": "2026-12-08",
+ "rateUsdEur": 0.91912,
+ "rateDate": "2026-12-09",
  "counts": {
   "cards": 20233,
-  "priced": 19820,
-  "eu": 19480,
-  "us": 18700
+  "priced": 19821,
+  "eu": 19481,
+  "us": 18702
  }
 }
